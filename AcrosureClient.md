@@ -13,11 +13,9 @@ Create an AcrosureClient.
 |---|---|---|
 | token | string | An access token. |
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Name   | Type   | Description      |
+| -------|:------:| ----------------:|
+| token  | string | An access token. |
 
 ***
 
