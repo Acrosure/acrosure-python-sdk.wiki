@@ -70,6 +70,7 @@ Call Acrosure API with corresponding url & current API key.
 | data | dict   | A data object which is specified by Acrosure. |
 
 
+
 ## verify_signature(signature, data) → {boolean}
 Verify signature in webhook event.
 
