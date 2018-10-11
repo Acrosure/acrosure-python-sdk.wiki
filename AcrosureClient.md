@@ -59,9 +59,10 @@ Access token (or API Key)
 Call Acrosure API with corresponding url & current API key.
 
 **Parameters:**
-Name	Type	Description
-path	string	An API path.
-data	Object	A data object which is specified by Acrosure.
+| Name | Type   | Description                                   |
+| -----|:------:| ---------------------------------------------:|
+| path | string | An API path.                                  |
+| data | dict   | A data object which is specified by Acrosure. |
 
 ### verify_signature(signature, data) → {boolean}
 Verify signature in webhook event.
