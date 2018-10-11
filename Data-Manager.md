@@ -10,6 +10,7 @@ Represents an DataManager. (You most likely shouldn't be accessing this directly
 Create an data manager.
 
 **Parameters:**
+
 |Name	|Type|	Description|
 |---|---|---|
 |call_api|	function	|A function which call Acrosure API.|
