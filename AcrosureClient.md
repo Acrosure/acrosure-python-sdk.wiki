@@ -9,8 +9,9 @@ AcrosureClient(token)
 Create an AcrosureClient.
 
 **Parameters:**
-Name	Type	Description
-token	string	An access token.
+| Name | Type | Description |
+|---|---|---|
+| token | string | An access token. |
 
 ***
 
