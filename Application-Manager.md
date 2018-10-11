@@ -39,16 +39,17 @@ Confirm current application.
 
 **Type**
 * Object
-create(args) → {Object}
-Create an application and change ApplicationManager#id if possible.
-Parameters:
-Name	Type	Description
-args	Object	An object consists of several properties.
-Properties
-Name	Type	Attributes	Description
-product_id	string		A product id.
-basic_data	Object	<optional>
-Application's basic_data.
+
+## create(parameters...) → {dict}
+Create an application.
+
+**Parameters:**
+
+|Name	|Type|	Description|
+|---|---|---|
+|product_id|	string|		A product id.|
+|basic_data|	dict <optional> | Application's basic_data.|
+
 package_options	Object	<optional>
 Application's package_options.
 additional_data	Object	<optional>
