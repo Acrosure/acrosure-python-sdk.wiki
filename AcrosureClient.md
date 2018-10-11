@@ -30,11 +30,13 @@ DataManager (You should be using this instead of trying to access DataManager di
 **Type:**
 * DataManager
 
+
 ## policy :PolicyManager
 PolicyManager (You should be using this instead of trying to access PolicyManager directly)
 
 **Type:**
 * PolicyManager
+
 
 ## product :ProductManager
 ProductManager (You should be using this instead of trying to access ProductManager directly)
@@ -42,11 +44,13 @@ ProductManager (You should be using this instead of trying to access ProductMana
 **Type:**
 * ProductManager
 
+
 ## team :TeamManager
 TeamManager (You should be using this instead of trying to access TeamManager directly)
 
 **Type:**
 * TeamManager
+
 
 ## token :string
 Access token (or API Key)
@@ -64,6 +68,7 @@ Call Acrosure API with corresponding url & current API key.
 | -----|:------:| ---------------------------------------------:|
 | path | string | An API path.                                  |
 | data | dict   | A data object which is specified by Acrosure. |
+
 
 ## verify_signature(signature, data) → {boolean}
 Verify signature in webhook event.
