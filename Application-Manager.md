@@ -124,7 +124,7 @@ Get applications list with or without query.
 **Type**
 * list
 
-## select_package(args) → {list}
+## select_package(args) → {dict}
 Select package for current application.
 
 **Parameters:**
@@ -151,6 +151,7 @@ Submit current application.
 
 **Returns:**
 * Submitted application
+
 **Type**
 * dict
 
@@ -177,4 +178,4 @@ Update current application or with specified id.
 * Updated application
 
 **Type**
-* Object
+* dict
