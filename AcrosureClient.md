@@ -69,9 +69,11 @@ Call Acrosure API with corresponding url & current API key.
 Verify signature in webhook event.
 
 **Parameters:**
-Name	Type	Description
-signature	string	A signature received from webhook.
-data	string	A string of raw data.
+
+| Name      | Type   | Description                        |
+| ----------|:------:| ----------------------------------:|
+| signature | string | A signature received from webhook. |
+| data      | string | A string of raw data.              |
 
 **Returns:**
 Whether the signature is valid or not.
