@@ -114,6 +114,7 @@ Get available packages for current application.
 Get applications list with or without query.
 
 **Parameters:**
+
 |Name	|Type|	Description|
 |---|---|---|
 |query|dict| Query object (See Acrosure API document for more detail). |
