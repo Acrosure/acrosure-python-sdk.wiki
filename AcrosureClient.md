@@ -1,10 +1,10 @@
-# class AcrosureClient(args)
+# class AcrosureClient(token)
 Represents an Acrosure API client.
 
 ***
 
 ## Constructor
-AcrosureClient(token)
+**AcrosureClient(token)**
 
 Create an AcrosureClient.
 
