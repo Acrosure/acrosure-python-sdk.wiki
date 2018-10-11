@@ -18,7 +18,7 @@ Create an application manager.
 
 # Members
 ## call_api :function
-callAPI Function (which should be granted by AcrosureClient#callAPI )
+call_api Function (which should be granted by AcrosureClient#callAPI )
 
 **Type:**
 * function
@@ -68,6 +68,7 @@ Create an application.
 ## get(application_id) → {dict}
 Get an application with specify id or with current id.
 **Parameters:**
+
 | Name   | Type   | Description      |
 | -------|:------:| ----------------:|
 | id  | string | An application id. |
