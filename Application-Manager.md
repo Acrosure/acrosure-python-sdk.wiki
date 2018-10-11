@@ -23,8 +23,8 @@ call_api Function (which should be granted by AcrosureClient#callAPI )
 **Type:**
 * function
 
-## Methods
-**confirm(application_id) → {dict}**
+# Methods
+## confirm(application_id) → {dict}
 
 Confirm current application.
 
@@ -67,6 +67,7 @@ Create an application.
 
 ## get(application_id) → {dict}
 Get an application with specify id or with current id.
+
 **Parameters:**
 
 | Name   | Type   | Description      |
@@ -79,8 +80,9 @@ Get an application with specify id or with current id.
 **Type**
 * dict
 
-get_package(application_id) → {list}
+## get_package(application_id) → {list}
 Get current application's package.
+
 **Parameters:**
 
 | Name   | Type   | Description      |
@@ -93,96 +95,86 @@ Get current application's package.
 **Type**
 * list
 
-(async) getPackages(id) → {Array}
+## get_packages(application_id) → {list}
 Get available packages for current application.
-Parameters:
-Name	Type	Description
-id	string	An application id.
-Source:
-ApplicationManager.js, line 158
-Returns:
-Available packages
-Type
-Array
-(async) list(args) → {Array}
+
+**Parameters:**
+
+| Name   | Type   | Description      |
+| -------|:------:| ----------------:|
+| id  | string | An application id. |
+
+**Returns:**
+* Available packages
+
+**Type**
+* list
+
+## list(query) → {list}
 Get applications list with or without query.
-Parameters:
-Name	Type	Description
-args	Object	Query object (See Acrosure API document for more detail).
-Source:
-ApplicationManager.js, line 43
-Returns:
-Applications
-Type
-Array
-(async) redirectToPayment(args)
-Redirect to current application's payment page (Browser only).
-Parameters:
-Name	Type	Description
-args	Object	An object consists of several properties.
-Properties
-Name	Type	Description
-application_id	string	An application id.
-frontend_url	string	A string of redirect frontend URL.
-Source:
-ApplicationManager.js, line 247
-(async) selectPackage(args) → {Object}
+
+**Parameters:**
+|Name	|Type|	Description|
+|---|---|---|
+|query|dict| Query object (See Acrosure API document for more detail). |
+
+**Returns:**
+* Applications
+
+**Type**
+* list
+
+## select_package(args) → {list}
 Select package for current application.
-Parameters:
-Name	Type	Description
-args	Object	An object consists of several properties.
-Properties
-Name	Type	Description
-application_id	string	An application id.
-package_code	string	A string of package_code.
-Source:
-ApplicationManager.js, line 194
-Returns:
-Updated application
-Type
-Object
-(async) submit(id) → {Object}
+
+**Parameters:**
+
+|Name|	Type	|Description|
+|---|---|---|
+|application_id|	string	|An application id.|
+|package_code	|string|	A string of package_code.|
+
+**Returns:**
+* Updated application
+
+**Type**
+* dict
+
+## submit(id) → {dict}
 Submit current application.
-Parameters:
-Name	Type	Description
-id	string	An application id.
-Source:
-ApplicationManager.js, line 212
-Returns:
-Submitted application
-Type
-Object
-(async) update(args) → {Object}
+
+**Parameters:**
+
+| Name   | Type   | Description      |
+| -------|:------:| ----------------:|
+| id  | string | An application id. |
+
+**Returns:**
+* Submitted application
+**Type**
+* dict
+
+## update(args) → {dict}
 Update current application or with specified id.
-Parameters:
-Name	Type	Description
-args	Object	An object consists of several properties.
-Properties
-Name	Type	Attributes	Description
-application_id	string		An application id.
-basic_data	Object	<optional>
-Application's basic_data.
-package_options	Object	<optional>
-Application's package_options.
-additional_data	Object	<optional>
-Application's additional_data.
-attachments	Array	<optional>
-A list of files.
-package_code	string	<optional>
-A string of package_code.
-ref1	string	<optional>
-A string of reference #1.
-ref2	string	<optional>
-A string of reference #2.
-ref3	string	<optional>
-A string of reference #3.
-group_policy_id	string	<optional>
-A string of group policy id.
-step	int	<optional>
-A number of current step.
-Source:
-ApplicationManager.js, line 119
-Returns:
-Updated application
-Type
-Object
+
+**Parameters:**
+
+|Name	|Type|	Description|
+|---|---|---|
+|application_id|	string|		An application id.|
+|basic_data|	dict <optional> | Application's basic_data.|
+|package_options	|dict <optional>|Application's package_options.|
+|additional_data|dict <optional>|Application's additional_data.|
+|attachments|list <optional> |A list of files.|
+|package_code|string <optional> | A string of package_code. |
+|ref1|string <optional> | A string of reference #1.|
+|ref2|string <optional> | A string of reference #2. |
+|ref3 |string <optional> | A string of reference #3. |
+|group_policy_id |string <optional> | A string of group policy id. |
+|step |int <optional> | A number of current step. |
+
+**Returns:**
+* Updated application
+
+**Type**
+* Object
