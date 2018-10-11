@@ -35,10 +35,10 @@ Confirm current application.
 | application_id  | string | An application id. |
 
 **Returns:**
-*Confirmed application
+* Confirmed application
 
 **Type**
-* Object
+* dict
 
 ## create(parameters...) → {dict}
 Create an application.
@@ -49,68 +49,49 @@ Create an application.
 |---|---|---|
 |product_id|	string|		A product id.|
 |basic_data|	dict <optional> | Application's basic_data.|
+|package_options	|dict <optional>|Application's package_options.|
+|additional_data|dict <optional>|Application's additional_data.|
+|attachments|list <optional> |A list of files.|
+|package_code|string <optional> | A string of package_code. |
+|ref1|string <optional> | A string of reference #1.|
+|ref2|string <optional> | A string of reference #2. |
+|ref3 |string <optional> | A string of reference #3. |
+|group_policy_id |string <optional> | A string of group policy id. |
+|step |int <optional> | A number of current step. |
 
-package_options	Object	<optional>
-Application's package_options.
-additional_data	Object	<optional>
-Application's additional_data.
-attachments	Array	<optional>
-A list of files.
-package_code	string	<optional>
-A string of package_code.
-ref1	string	<optional>
-A string of reference #1.
-ref2	string	<optional>
-A string of reference #2.
-ref3	string	<optional>
-A string of reference #3.
-group_policy_id	string	<optional>
-A string of group policy id.
-step	int	<optional>
-A number of current step.
-Source:
-ApplicationManager.js, line 69
-Returns:
-Created application
-Type
-Object
-(async) get(id) → {Object}
+**Returns:**
+* Created application
+
+**Type**
+* dict
+
+## get(application_id) → {dict}
 Get an application with specify id or with current id.
-Parameters:
-Name	Type	Description
-id	string	An application id.
-Source:
-ApplicationManager.js, line 26
-Returns:
-An application
-Type
-Object
-(async, protected) get2C2PForm(args) → {Object}
-Get form element for 2c2p payment (This is being called by ApplicationManager#redirectToPayment, but it is exposed just in case you need to access the generated form directly).
-Parameters:
-Name	Type	Description
-args	Object	An object consists of several properties.
-Properties
-Name	Type	Description
-application_id	string	An application id.
-frontend_url	string	A string of redirect frontend URL.
-Source:
-ApplicationManager.js, line 265
-Returns:
-An form element
-Type
-Object
-(async) getPackage(id) → {Array}
+**Parameters:**
+| Name   | Type   | Description      |
+| -------|:------:| ----------------:|
+| id  | string | An application id. |
+
+**Returns:**
+* An application
+
+**Type**
+* dict
+
+get_package(application_id) → {list}
 Get current application's package.
-Parameters:
-Name	Type	Description
-id	string	An application id.
-Source:
-ApplicationManager.js, line 175
-Returns:
-Current application's package
-Type
-Array
+**Parameters:**
+
+| Name   | Type   | Description      |
+| -------|:------:| ----------------:|
+| id  | string | An application id. |
+
+**Returns:**
+* Current application's package
+
+**Type**
+* list
+
 (async) getPackages(id) → {Array}
 Get available packages for current application.
 Parameters:
