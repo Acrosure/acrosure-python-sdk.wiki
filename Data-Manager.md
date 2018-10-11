@@ -1,4 +1,4 @@
-# DataManager(call_api)
+# Class: DataManager(call_api)
 Represents an DataManager. (You most likely shouldn't be accessing this directly, use AcrosureClient#data instead.)
 
 ***
