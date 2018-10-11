@@ -59,6 +59,7 @@ Access token (or API Key)
 Call Acrosure API with corresponding url & current API key.
 
 **Parameters:**
+
 | Name | Type   | Description                                   |
 | -----|:------:| ---------------------------------------------:|
 | path | string | An API path.                                  |
