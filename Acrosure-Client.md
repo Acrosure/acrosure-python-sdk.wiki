@@ -1,4 +1,4 @@
-# Class :AcrosureClient(token)
+# Class: AcrosureClient(token)
 Represents an Acrosure API client.
 
 ***
