@@ -1,5 +1,4 @@
-# Class: AcrosureClient
-# AcrosureClient(args)
+# class AcrosureClient(args)
 Represents an Acrosure API client.
 
 ***
@@ -8,6 +7,7 @@ Represents an Acrosure API client.
 AcrosureClient(token)
 
 Create an AcrosureClient.
+
 **Parameters:**
 Name	Type	Description
 token	string	An access token.
