@@ -15,13 +15,7 @@ Create an policy manager.
 |call_api|	function	|A function which call Acrosure API.|
 
 # Members
-## call_api :function
-call_api Function (which should be granted by AcrosureClient#callAPI )
 
-**Type:**
-* function
-
-# Members
 ## call_api :function
 call_api Function (which should be granted by AcrosureClient#callAPI )
 
@@ -34,6 +28,7 @@ call_api Function (which should be granted by AcrosureClient#callAPI )
 Get policy with the specify id.
 
 **Parameters:**
+
 |Name	|Type|	Description|
 |---|---|---|
 |id|	string|	Policy id.|
