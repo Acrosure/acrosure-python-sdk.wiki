@@ -13,6 +13,7 @@ Create an AcrosureClient.
 | Name   | Type   | Description      |
 | -------|:------:| ----------------:|
 | token  | string | An access token. |
+| api_url | string, optional | An api endpoint (default is https://api.acrosure.com) |
 
 ***
 
